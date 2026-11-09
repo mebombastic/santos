@@ -682,5 +682,13 @@
   updateWhatsApp();
   langHooks.push(updateWhatsApp);
 
+  // floating reservation button: appears once the visitor scrolls past the first screen
+  var fab = document.querySelector(".fab-wa");
+  if (fab) {
+    var toggleFab = function () { fab.classList.toggle("show", window.scrollY > window.innerHeight * 0.6); };
+    window.addEventListener("scroll", toggleFab, { passive: true });
+    toggleFab();
+  }
+
   onScroll();
 })();
