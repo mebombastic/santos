@@ -631,19 +631,3 @@ p { margin: 0 0 1.1em; }
   .carousel { width: 280px; height: 400px; margin: -200px 0 0 -140px; }
   .footer-grid { grid-template-columns: 1fr; }
 }
-
-/* ---------- Floating WhatsApp reservation button ---------- */
-.fab-wa {
-  position: fixed; right: clamp(14px, 3vw, 28px); bottom: clamp(14px, 3vw, 28px); z-index: 150;
-  display: flex; align-items: center; gap: 0.6rem; padding: 0.85rem 1.3rem 0.85rem 1rem;
-  background: var(--wine); color: #fff; border-radius: 999px;
-  font-family: var(--body); font-size: 0.78rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase;
-  box-shadow: 0 10px 28px rgba(58, 21, 20, 0.28);
-  opacity: 0; transform: translateY(20px); pointer-events: none;
-  transition: opacity 0.5s var(--ease-out), transform 0.5s var(--ease-out), background 0.3s;
-}
-.fab-wa.show { opacity: 1; transform: none; pointer-events: auto; }
-.fab-wa:hover { background: #551b1a; }
-.fab-wa svg { width: 22px; height: 22px; flex: none; }
-.menu-open .fab-wa { opacity: 0; pointer-events: none; }
-@media (max-width: 600px) { .fab-wa { padding: 0.95rem; } .fab-wa span { display: none; } .fab-wa svg { width: 26px; height: 26px; } }
