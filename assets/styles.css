@@ -632,3 +632,5 @@ p { margin: 0 0 1.1em; }
   .footer-grid { grid-template-columns: 1fr; }
 }
 
+.philo-solo { margin: 0 auto; max-width: 640px; text-align: center; }
+.philo-solo > * { margin-left: auto; margin-right: auto; text-align: center; } .philo-solo .eyebrow { display: block; }
