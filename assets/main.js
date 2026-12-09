@@ -654,6 +654,11 @@
           top.append(n, dots, p);
           d.appendChild(top);
           if (it.desc) { var ds = document.createElement("p"); ds.textContent = pick(it.desc); d.appendChild(ds); }
+          if (it.img) {
+            var fig = document.createElement("figure"); fig.className = "dish-photo";
+            var im = document.createElement("img"); im.src = it.img; im.alt = pick(it.name); im.loading = "lazy";
+            fig.appendChild(im); d.appendChild(fig); d.classList.add("has-photo");
+          }
           list.appendChild(d);
         });
         menuRoot.append(h, list);

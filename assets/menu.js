@@ -112,7 +112,7 @@ window.SANTOS_MENU = [
       { name: { sq: "File viçi", bs: "Teleći file", en: "Veal fillet" }, price: "7.50 € / 13.00 €" },
       { name: { sq: "Ramstek", bs: "Ramstek", en: "Rump steak" }, price: "7.00 € / 12.00 €" },
       { name: { sq: "Biftek", bs: "Biftek", en: "Beef steak" }, price: "15.50 €" },
-      { name: { sq: "Bërxollë (kotletë)", bs: "Kotlet", en: "Chop (cutlet)" }, price: "8.00 € / 14.00 €" }
+      { name: { sq: "Bërxollë (kotletë)", bs: "Kotlet", en: "Chop (cutlet)" }, price: "8.00 € / 14.00 €", img: "images/kotlet.jpg?v=1" }
     ]
   },
   {
@@ -147,7 +147,7 @@ window.SANTOS_MENU = [
       { name: { sq: "File nature me salcë të bardhë", bs: "Natur šnicla u bijelom sosu", en: "Veal steak nature in white sauce" }, price: "7.50 € / 13.50 €" },
       { name: { sq: "Biftek \u201cSANTOS\u201d", bs: "Biftek \u201cSANTOS\u201d", en: "Beef steak \u201cSANTOS\u201d" }, price: "17.00 €" },
       { name: { sq: "Biftek \u201cStroganoff\u201d", bs: "Biftek sote \u201cStroganoff\u201d", en: "Beef Stroganoff" }, price: "14.00 €" },
-      { name: { sq: "Medalion viçi me kërpudha", bs: "Teleći medaljoni sa pečurkama", en: "Veal medallions with mushrooms" }, price: "8.00 € / 14.50 €" },
+      { name: { sq: "Medalion viçi me kërpudha", bs: "Teleći medaljoni sa pečurkama", en: "Veal medallions with mushrooms" }, price: "8.00 € / 14.50 €", img: "images/medaljon.jpg?v=1" },
       { name: { sq: "Medalion të mbushur", bs: "Punjeni medaljoni", en: "Stuffed veal medallions" }, price: "8.50 € / 15.50 €" },
       { name: { sq: "Medalion në salcë të bardhë me kërpudha", bs: "Medaljoni u bijelom sosu sa pečurkama", en: "Veal medallions in white sauce with mushrooms" }, price: "8.00 € / 14.50 €" },
       { name: { sq: "Biftek i fërguar", bs: "Pohovani biftek", en: "Breaded beef steak" }, price: "16.00 €" },
