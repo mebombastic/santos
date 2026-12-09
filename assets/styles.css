@@ -639,3 +639,4 @@ p { margin: 0 0 1.1em; }
 .dish-pair .split-media { width: 100%; margin: 0; }
 .dish-pair .split-media .media { width: 100%; }
 .dish-pair figcaption { margin-top: 1.1rem; text-align: center; font-family: var(--display); font-style: italic; font-size: clamp(1.05rem, 1.8vw, 1.35rem); color: var(--ink); }
+.philo-merge { padding-top: 0; }
