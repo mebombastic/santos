@@ -230,7 +230,8 @@
   function flattenArches() {
     var vh = window.innerHeight;
     arches.forEach(function (m) {
-      var r = m.getBoundingClientRect();
+      var g = m.closest(".dish-pair");
+      var r = (g || m).getBoundingClientRect();
       if (r.bottom < -50 || r.top > vh + 50) return;
       var c = (r.top + r.height / 2) / vh;
       var a = Math.max(0, Math.min(1, (c - 0.12) / 0.4));
