@@ -163,7 +163,7 @@ window.SANTOS_MENU = [
       { name: { sq: "Mish viçi i pjekur", bs: "Dinstana teletina", en: "Braised veal" }, price: "7.50 € / 13.00 €" },
       { name: { sq: "Muskuj", bs: "Ribić", en: "Lean beef" }, price: "7.00 € / 12.00 €" },
       { name: { sq: "Mish viçi i pjekur në zjarr", bs: "Dinstana teletina na žaru", en: "Braised veal finished on the grill" }, price: "7.50 € / 13.00 €" },
-      { name: { sq: "Brinjë viçi", bs: "Teleća rebarca", en: "Veal ribs" }, price: "9.00 € / 14.00 €" },
+      { name: { sq: "Bri viçi", bs: "Teleća rebarca", en: "Veal ribs" }, price: "9.00 € / 14.00 €" },
       { name: { sq: "Gjuri viçi (200 g)", bs: "Teleća koljenica (200 g)", en: "Veal shank (200 g)" }, price: "11.00 €" }
     ]
   }
