@@ -69,7 +69,7 @@ p { margin: 0 0 1.1em; }
   color: var(--accent);
   margin-bottom: 1.1rem;
 }
-.lead { font-family: var(--display); font-size: clamp(1.3rem, 2vw, 1.55rem); line-height: 1.6; color: var(--muted); text-align: justify; text-align-last: center; hyphens: auto; margin-top: 1.8rem; }
+.lead { font-family: var(--display); font-size: clamp(1.3rem, 2vw, 1.55rem); line-height: 1.6; color: var(--ink-soft); text-align: justify; text-align-last: center; hyphens: auto; margin-top: 1.8rem; }
 .stars { color: var(--star); letter-spacing: 0.12em; }
 
 /* ---------- Buttons ---------- */
@@ -452,13 +452,13 @@ p { margin: 0 0 1.1em; }
 .split-media { position: relative; }
 
 /* ---------- Gucci-style home blocks ---------- */
-.g-intro { padding: clamp(3.5rem, 8vw, 6rem) 0; }
+.g-intro { padding: clamp(2.8rem, 6vw, 4.5rem) 0; }
 .g-intro .lead { margin: 0; }
-.g-block { padding: clamp(4rem, 9vw, 7rem) 0; }
+.g-block { padding: clamp(2.8rem, 6.5vw, 5rem) 0; }
 .g-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(3rem, 8vw, 8rem); align-items: center; max-width: 1100px; }
 .g-block:nth-of-type(even) .g-media { order: 2; }
 .g-media .media { width: min(420px, 100%); aspect-ratio: 4 / 5; margin: 0 auto; }
-.g-text .eyebrow { color: var(--muted); letter-spacing: 0.14em; font-size: 0.72rem; margin-bottom: 1.4rem; }
+.g-text .eyebrow { color: var(--accent); font-family: var(--display); font-style: italic; text-transform: none; letter-spacing: 0.01em; font-size: 1.2rem; margin-bottom: 0.6rem; }
 .g-text h2 { font-size: clamp(3rem, 6vw, 4.6rem); font-weight: 400; margin-bottom: 1.6rem; }
 .g-text p:not(.eyebrow) { max-width: 40ch; font-size: 1.05rem; line-height: 1.85; }
 .g-text .link-arrow { margin-top: 1.4rem; }
