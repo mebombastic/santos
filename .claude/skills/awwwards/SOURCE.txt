@@ -1,0 +1,1 @@
+Source: https://github.com/tponscr-debug/claude-skill-awwwards (commit d18aa0c, MIT license). Only change: the references path in SKILL.md points to the local folder.
