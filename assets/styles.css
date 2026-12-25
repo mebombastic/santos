@@ -677,7 +677,7 @@ p { margin: 0 0 1.1em; }
 #fest .f-logo{position:absolute;top:50%;left:50%;transform:translate(-50%,-62%);font-size:clamp(17px,2.6vw,24px);transition:opacity .5s,transform .8s var(--ease-out)}
 #fest .f-logo .logo-top{color:#fff}#fest .f-logo .logo-main{background-image:linear-gradient(180deg,#f3cfc6,#d9857a 55%,#b05a50)}#fest .f-logo .logo-o{color:#e09a8f}#fest .f-logo .logo-since{color:#e6cdb9}#fest .f-logo .logo-since i{background:linear-gradient(90deg,#b05a50,#f3cfc6)}
 #fest .f-wish{position:absolute;top:50%;left:0;right:0;margin:0;text-align:center;transform:translateY(2.2rem);font-family:var(--display);font-style:italic;font-size:clamp(1.3rem,2.4vw,1.8rem);color:#f3dcc9;opacity:0;animation:fIn .8s .5s var(--ease-out) forwards;transition:opacity .5s}
-#fest .f-bar{position:absolute;top:50%;left:50%;width:min(170px,44vw);height:1px;background:rgba(243,220,201,.25);transform:translate(-50%,5.4rem);overflow:hidden;transition:opacity .4s}
+#fest .f-bar{position:absolute;top:50%;left:50%;width:min(170px,44vw);height:1px;background:rgba(243,220,201,.25);transform:translate(-50%,2.6rem);overflow:hidden;transition:opacity .4s}
 #fest .f-bar i{position:absolute;inset:0;background:#d8b77c;transform:scaleX(0);transform-origin:left;animation:fBar 1.6s .2s var(--ease-out) forwards}
 @keyframes fBar{to{transform:scaleX(1)}}@keyframes fIn{from{opacity:0;transform:translateY(2.8rem)}to{opacity:1;transform:translateY(2.2rem)}}
 #fest.cards .f-logo{opacity:0;transform:translate(-50%,-90%)}#fest.cards .f-wish,#fest.cards .f-bar{opacity:0;animation:none}
